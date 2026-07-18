@@ -2,13 +2,13 @@
 
 An online t-shirt store focused on high-quality, original designs that are completely free of copyright issues. The brand emphasizes clean, well-crafted visual design and aims to offer unique, original apparel without any licensing or intellectual property concerns.
 
-Source: https://-67c7c3ed.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלו חולצות מקוריות ללא זכויות יוצרים — הסטייל של היום
 
-URL: https://-67c7c3ed.zappy5.app
+URL: https://example.com
 Description: חנות אונליין לחולצות טרנדיות בעיצוב נקי ומקורי, נקיות לחלוטין מזכויות יוצרים. קניית חולצות אופנתיות אונליין במשלוח מהיר. הצטרפו עכשיו לסטייל המנצח!
 
 גלו חולצות מקוריות ללא זכויות יוצרים — הסטייל של היום
@@ -593,7 +593,7 @@ Description: חנות אונליין לחולצות טרנדיות בעיצוב 
 
 ## מדיניות פרטיות
 
-URL: https://-67c7c3ed.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -863,7 +863,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-67c7c3ed.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1142,7 +1142,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-67c7c3ed.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1440,7 +1440,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפנית אלינו
 
-URL: https://-67c7c3ed.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: הסטייל של היום - תודה שפנית אלינו
 
 תודה שפנית אלינו
