@@ -1,0 +1,70 @@
+# הסטייל של היום — Generative Engine Optimization Map
+
+> An online t-shirt store focused on high-quality, original designs that are completely free of copyright issues. The brand emphasizes clean, well-crafted visual design and aims to offer unique, original apparel without any licensing or intellectual property concerns.
+
+---
+
+## Pages
+
+### דף הבית
+https://-67c7c3ed.zappy5.app
+חנות אונליין לחולצות טרנדיות בעיצוב נקי ומקורי, נקיות לחלוטין מזכויות יוצרים. קניית חולצות אופנתיות אונליין במשלוח מהיר. הצטרפו עכשיו לסטייל המנצח!
+
+### תודה שפנית אלינו
+https://-67c7c3ed.zappy5.app/thank-you
+הסטייל של היום - תודה שפנית אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-67c7c3ed.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-67c7c3ed.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-67c7c3ed.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-67c7c3ed.zappy5.app
+- Endpoint: https://-67c7c3ed.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About הסטייל של היום
+An online t-shirt store focused on high-quality, original designs that are completely free of copyright issues. The brand emphasizes clean, well-crafted visual design and aims to offer unique, original apparel without any licensing or intellectual property concerns.
+
+## Target Audience
+- צעירים אופנתיים
+- קונים ידידותיים לסביבה
+- עוקבי טרנדים
+
+## Industry
+Fashion & Apparel E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-67c7c3ed.zappy5.app/sitemap.xml
+- Robots: https://-67c7c3ed.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-67c7c3ed.zappy5.app/llms-full.txt
