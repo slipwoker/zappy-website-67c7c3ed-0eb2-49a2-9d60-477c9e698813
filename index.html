@@ -778,10 +778,10 @@ body:has(.zappy-announcement-bar) main > section[class*="hero"]:first-of-type {
   <nav class="navbar" dir="rtl">
   <!-- Mobile buttons: MUST be direct children of .navbar (outside nav-container) -->
   <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
-    <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+    <svg style="display:block !important" class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
       <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
     </svg>
-    <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+    <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display:none !important">
       <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
     </svg>
   </button>
@@ -796,13 +796,11 @@ body:has(.zappy-announcement-bar) main > section[class*="hero"]:first-of-type {
   <div class="nav-container">
     <div class="nav-right-group"><div class="nav-brand">
       <a href="/" class="logo-link"><img class="logo" src="/assets/site-image-image-1.webp" alt="הסטייל של היום" decoding="async" width="35" height="35"></a>
-    </div><ul class="nav-menu" id="navMenu"><li><a href="#manifesto">מניפסט</a></li><li><a href="#showcase">תצוגה</a></li><li><a href="#proof">הוכחה</a></li><li><a href="#benefits">יתרונות</a></li><li><a href="#testimonials">המלצות</a></li><li class="mobile-contact-link nav-cta-mobile-item"><a href="#contact" class="nav-cta-btn">צור קשר</a></li></ul></div>
+    </div><ul class="nav-menu" id="navMenu"><li><a href="#manifesto">מניפסט</a></li><li><a href="#showcase">תצוגה</a></li><li><a href="#proof">הוכחה</a></li><li><a href="#benefits">יתרונות</a></li><li><a href="#testimonials">המלצות</a></li></ul></div>
     
     
     
-    <div class="nav-cta-container">
-      <a href="#contact" class="nav-cta-btn">צור קשר</a>
-    </div>
+    <div class="nav-cta-container"><li class="nav-cta-item"><a href="#contact" class="nav-cta-btn">צור קשר</a></li></div>
   </div>
 </nav>
 <script>
@@ -1275,7 +1273,7 @@ body:has(.zappy-announcement-bar) main > section[class*="hero"]:first-of-type {
     <h1 class="hero-headline">חולצות מקוריות בעיצוב מושלם – בלי דאגות של זכויות יוצרים</h1>
     <h3 class="hero-subtitle">חולצות איכותיות לצעירים שמבינים בסטייל ומחפשים ויזואליות עצמאית ונועזת</h3>
     <p class="hero-paragraph">כל גרפיקה נוצרת ככיוון עיצובי מקורי, מעובדת בקפידה ונבחרת ללבוש יומיומי. אנחנו דואגים שכל הדפס יהיה נקי מזכויות יוצרים – כדי שתוכלו ללבוש את הסטייל שלכם בראש שקט.</p>
-    <div class="hero-cta-group" style="">
+    <div class="hero-cta-group">
       <a href="#manifesto" class="hero-cta-primary" data-native-element="true" data-element-id="btn-1784420204043-xappea8uz" data-element-type="button" style="outline: none; color: rgb(255, 255, 255) !important; border-color: rgb(255, 143, 90) !important; background-color: rgb(255, 143, 90) !important; background-image: none !important;">להתחיל בירור חולצה</a>
       <a href="#manifesto" class="hero-cta-secondary" data-native-element="true" data-element-id="btn-1784420225466-foqh854sa" data-element-type="button" style="outline: none; border-color: rgb(255, 255, 255) !important; color: rgb(255, 255, 255) !important; background-color: rgb(255, 255, 255) !important; background-image: none !important;">לצפות בכיווני עיצוב</a>
     </div>
